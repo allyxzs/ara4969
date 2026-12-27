@@ -1,0 +1,10 @@
+name: ara4969
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Packaging Curator — creative packaging curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4969, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4969:
+    main: src/main.cr
